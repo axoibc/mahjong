@@ -1,0 +1,16 @@
+[project]
+name = "mahjong-solitaire"
+version = "0.1.0"
+description = "Mahjong solitaire tile-matching game"
+requires-python = ">=3.11"
+dependencies = ["pygame-ce>=2.5.6"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
